@@ -96,4 +96,4 @@ For the full offline experience, download the `gemma-2b-it-cpu-int4.bin` model a
 ---
 
 ## 📜 License
-MIT License - Developed for the 2024 Gemma Challenge.
+MIT License - Developed for the 2026 Gemma Challenge.
