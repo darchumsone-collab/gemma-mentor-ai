@@ -7,9 +7,7 @@ Gemma Mentor AI is a world-class, competition-ready Android application specific
 ## 🚀 Vision
 In many parts of the world, internet access is a luxury, yet education is a right. Gemma Mentor AI bridges this gap by leveraging **Gemma 4's** high-reasoning capabilities directly on edge devices, enabling elite-level coaching, document analysis, and multilingual support without needing a constant cloud connection.
 
----
 
-## 🛠 Challenge Optimization Goals (The Winning Edge)
 
 ### 1. Local AI Execution (Edge Intelligence)
 - **Offline Inference**: Designed to run quantized Gemma 4 models (2B-IT) locally using MediaPipe LLM Inference.
